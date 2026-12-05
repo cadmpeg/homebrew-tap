@@ -1,25 +1,25 @@
 class Cadmpeg < Formula
   desc "Convert and inspect native CAD files."
   homepage "https://github.com/cadmpeg/cadmpeg"
-  version "0.6.12"
+  version "0.7.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/cadmpeg/cadmpeg/releases/download/v0.6.12/cadmpeg-aarch64-apple-darwin.tar.xz"
-      sha256 "235051dd5a8a519abcf380b022837dd42ab043f819193fab92750783089aaa98"
+      url "https://github.com/cadmpeg/cadmpeg/releases/download/v0.7.0/cadmpeg-aarch64-apple-darwin.tar.xz"
+      sha256 "618232988fa5d2e9b313486949dad4fdd9d9b4a4f90902fb7b0e2c4b4b107942"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/cadmpeg/cadmpeg/releases/download/v0.6.12/cadmpeg-x86_64-apple-darwin.tar.xz"
-      sha256 "a8bb431275dbb511260a725874104d3858b8f5c3f232c61af3c731baed15fea3"
+      url "https://github.com/cadmpeg/cadmpeg/releases/download/v0.7.0/cadmpeg-x86_64-apple-darwin.tar.xz"
+      sha256 "cc876831f0ee7ea19a3080a2bac6a8cbb0633d3b1f13ee87e2acf6c26a41c596"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/cadmpeg/cadmpeg/releases/download/v0.6.12/cadmpeg-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d50be20395f01e0d57dd4404caac385d87a53dd49e585ee2b13ac2d64f88f7d9"
+      url "https://github.com/cadmpeg/cadmpeg/releases/download/v0.7.0/cadmpeg-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "12f1b4288369c04ab9831c831d93d7007a230d81c1ea4cd81bdc23ceab8c2979"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/cadmpeg/cadmpeg/releases/download/v0.6.12/cadmpeg-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "88366e96420481830911f7d390575fd871d8ee2488bf430b3700f46a67343305"
+      url "https://github.com/cadmpeg/cadmpeg/releases/download/v0.7.0/cadmpeg-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b503754aa10833615cf551db366f731f280fbf4a17a54ee603d89c8a9c24e0ee"
     end
   end
   license "Apache-2.0"
